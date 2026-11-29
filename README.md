@@ -4,6 +4,10 @@
 
 Receives photos and videos from a Sony camera's **Send to Computer** over Wi-Fi. Requires macOS 27. Tested with an ILCE-6400 (a6400). Not affiliated with Sony.
 
+**[Download the latest release](https://github.com/manueldeprada/SonyWiFiImport/releases/latest)** (signed with Developer ID and notarized), then move the app to Applications.
+
+<p align="center"><img src="docs/screenshot.png" width="560" alt="Sony Wi-Fi Import main window, ready to import"></p>
+
 ## Setup
 
 1. **Pair once over USB.** Set the camera's USB Connection to Mass Storage, click **Pair camera…** and connect the camera. Then choose **Use with Sony Wi-Fi Import** for the camera in the menu bar's accessories menu.
