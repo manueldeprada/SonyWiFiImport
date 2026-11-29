@@ -1,0 +1,66 @@
+name: SonyWiFiImport
+options:
+  bundleIdPrefix: com.manueldeprada
+  deploymentTarget:
+    macOS: "27.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: PAJ4L89MD3
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    MACOSX_DEPLOYMENT_TARGET: "27.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+targets:
+  SonyWiFiImport:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      - path: Resources
+    entitlements:
+      path: Resources/SonyWiFiImport.entitlements
+      properties:
+        com.apple.developer.accessory-access.usb: true
+    settings:
+      base:
+        PRODUCT_NAME: Sony Wi-Fi Import
+        PRODUCT_BUNDLE_IDENTIFIER: com.manueldeprada.SonyWiFiImport
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Sony Wi-Fi Import
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.photography
+        INFOPLIST_KEY_NSHumanReadableCopyright: "MIT License. Not affiliated with Sony."
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Sony Wi-Fi Import listens for your camera's Send to Computer announcement on the local network and downloads the photos it offers."
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Pairing/SonyWiFiImport-Bridging-Header.h
+        CLANG_ENABLE_OBJC_ARC: YES
+        OTHER_LDFLAGS: ["-framework", "IOUSBHost", "-framework", "IOKit", "-framework", "AccessoryAccess"]
+  SonyWiFiImportTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/SonyWiFiImportTests
+      - path: Sources/PTPIP/ByteCoding.swift
+      - path: Sources/PTPIP/PTPIPPackets.swift
+      - path: Sources/PTPIP/PTPObjectInfo.swift
+      - path: Sources/PTPIP/PTPDeviceInfo.swift
+      - path: Sources/Discovery/SSDPMessage.swift
+      - path: Sources/Import/ImportPlan.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.manueldeprada.SonyWiFiImportTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  SonyWiFiImport:
+    build:
+      targets:
+        SonyWiFiImport: all
+        SonyWiFiImportTests: [test]
+    test:
+      targets:
+        - SonyWiFiImportTests

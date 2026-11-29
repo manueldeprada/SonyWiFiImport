@@ -1,0 +1,591 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FD09256A8581327E74C3D9F /* AppLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7612935CCCE9EACD5FE846FA /* AppLog.swift */; };
+		1EEB363AE0AFB0EC589DDC62 /* SSDPMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 560CC80B202610B529FE5687 /* SSDPMessage.swift */; };
+		24B92C394E9F11FA25B70828 /* PTPDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA92F9C979BEF7F02F428DAB /* PTPDeviceInfo.swift */; };
+		2CA56064745369F3522A1A9E /* SSDPMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 560CC80B202610B529FE5687 /* SSDPMessage.swift */; };
+		2DC5C2B79B3EA4ED323E0314 /* MenuBarMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 552098BE270C78BA7C3039CA /* MenuBarMenu.swift */; };
+		33E970D41CF1A7A961128B07 /* PTPIPPackets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F4E17DC1A48833A7223859 /* PTPIPPackets.swift */; };
+		3D68B368B41CFE2F38974CA5 /* PTPObjectInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7498F34A384570FAB50886F0 /* PTPObjectInfo.swift */; };
+		466E3F0280EDCF938ECAF6D9 /* PTPSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A3FD8E9B95190927A5A032 /* PTPSession.swift */; };
+		46CCF7ED453453E2CA40B486 /* ImportEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D62E938331D010DF571BA81B /* ImportEngine.swift */; };
+		50063F9341F284F145ACE7FF /* SonyWiFiImportApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A726572D89F607A8283142 /* SonyWiFiImportApp.swift */; };
+		574E7F20B7FB3C5D71C2B73D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE996A69CE2E9F11CBCD69A /* SettingsView.swift */; };
+		58DA85AF3F84766B59FD68B4 /* ProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69C5426BFD7C96FD22F61E28 /* ProtocolTests.swift */; };
+		5E877591B46BF2103F47CF04 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DCA9A1F7CAF940CE5E69F49 /* AppModel.swift */; };
+		6E4DA04450FD934221AF1A2B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1A2C89B189A11093D09C36E /* Assets.xcassets */; };
+		74608DB4E3CB09BD0490C937 /* PTPIPSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 238B9D49DBA3DF75786074EA /* PTPIPSocket.swift */; };
+		7AF310D7AB2ADC374704B4FB /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B9978C8F4688A230D1245E5 /* MainView.swift */; };
+		7AFC12ECFC958D9B1744911E /* ByteCoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1C5BD89EB616B01795D363 /* ByteCoding.swift */; };
+		8AF1EEC2C64350ED2F5032E2 /* PTPIPPackets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F4E17DC1A48833A7223859 /* PTPIPPackets.swift */; };
+		8BC08F59971172CC34405018 /* ActivityLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D6C8C187BB66461E1F7E17 /* ActivityLogView.swift */; };
+		98B406BE0A4CFDAC526342BB /* SSDPMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFFA2A2286175AC0083EEB30 /* SSDPMonitor.swift */; };
+		B2F6BF80C0F1DCF83D15E438 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A0478D1568D626AFBB8514D /* Preferences.swift */; };
+		B5DDE410BDDC8DB08A47A328 /* PTPObjectInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7498F34A384570FAB50886F0 /* PTPObjectInfo.swift */; };
+		B96F81E4644ABAF54320B642 /* PairingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53FC27C1567A61A331EDFAEF /* PairingSheet.swift */; };
+		C8DD06C59E4EEF2C37B3672B /* ImportLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5B99EB11F7F68DB79D89F0 /* ImportLedger.swift */; };
+		D886353AFFE5E68466D3E1DA /* ByteCoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1C5BD89EB616B01795D363 /* ByteCoding.swift */; };
+		DB37075BE019EBBD7F224F8A /* ImportPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6FE9C8892895533E17DBF4 /* ImportPlan.swift */; };
+		DC6678B15E29D4FC119FF541 /* PTPDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA92F9C979BEF7F02F428DAB /* PTPDeviceInfo.swift */; };
+		DFB2774491557B58F8C5CABB /* SWIUSBPairing.m in Sources */ = {isa = PBXBuildFile; fileRef = 8AA80FAF55C1756490581AAE /* SWIUSBPairing.m */; };
+		F1107684BA46861DC0FF5DC9 /* ImportPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6FE9C8892895533E17DBF4 /* ImportPlan.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		08A726572D89F607A8283142 /* SonyWiFiImportApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyWiFiImportApp.swift; sourceTree = "<group>"; };
+		0F6FE9C8892895533E17DBF4 /* ImportPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportPlan.swift; sourceTree = "<group>"; };
+		238B9D49DBA3DF75786074EA /* PTPIPSocket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTPIPSocket.swift; sourceTree = "<group>"; };
+		23F4E17DC1A48833A7223859 /* PTPIPPackets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTPIPPackets.swift; sourceTree = "<group>"; };
+		53FC27C1567A61A331EDFAEF /* PairingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingSheet.swift; sourceTree = "<group>"; };
+		552098BE270C78BA7C3039CA /* MenuBarMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarMenu.swift; sourceTree = "<group>"; };
+		560CC80B202610B529FE5687 /* SSDPMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSDPMessage.swift; sourceTree = "<group>"; };
+		57345420082A7C146FE03513 /* SonyWiFiImportTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SonyWiFiImportTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		69C5426BFD7C96FD22F61E28 /* ProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolTests.swift; sourceTree = "<group>"; };
+		6DCA9A1F7CAF940CE5E69F49 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		6E5B99EB11F7F68DB79D89F0 /* ImportLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportLedger.swift; sourceTree = "<group>"; };
+		7498F34A384570FAB50886F0 /* PTPObjectInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTPObjectInfo.swift; sourceTree = "<group>"; };
+		75D6C8C187BB66461E1F7E17 /* ActivityLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLogView.swift; sourceTree = "<group>"; };
+		7612935CCCE9EACD5FE846FA /* AppLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLog.swift; sourceTree = "<group>"; };
+		76A3FD8E9B95190927A5A032 /* PTPSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTPSession.swift; sourceTree = "<group>"; };
+		7DE996A69CE2E9F11CBCD69A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		85C336CA1E4697D1A12D1D77 /* SonyWiFiImport.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SonyWiFiImport.entitlements; sourceTree = "<group>"; };
+		8A0478D1568D626AFBB8514D /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		8AA80FAF55C1756490581AAE /* SWIUSBPairing.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SWIUSBPairing.m; sourceTree = "<group>"; };
+		8B9978C8F4688A230D1245E5 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		A932F67F524539FD00F9D95F /* SonyWiFiImport-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SonyWiFiImport-Bridging-Header.h"; sourceTree = "<group>"; };
+		B1A2C89B189A11093D09C36E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D4B776B51DD6BAE2F1813609 /* SWIUSBPairing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SWIUSBPairing.h; sourceTree = "<group>"; };
+		D62E938331D010DF571BA81B /* ImportEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportEngine.swift; sourceTree = "<group>"; };
+		DFFA2A2286175AC0083EEB30 /* SSDPMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSDPMonitor.swift; sourceTree = "<group>"; };
+		ED1C5BD89EB616B01795D363 /* ByteCoding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteCoding.swift; sourceTree = "<group>"; };
+		FA251C5D73886084C3BE4A14 /* SonyWiFiImport.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SonyWiFiImport.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA92F9C979BEF7F02F428DAB /* PTPDeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTPDeviceInfo.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05DF307D8A4B85D2DF45580F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				24CF360FCADFEE53787F69F7 /* SonyWiFiImportTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		0F1EC31CEB492D587FF28000 = {
+			isa = PBXGroup;
+			children = (
+				156DB097C213219ECD4EB8B3 /* Resources */,
+				974C066A3BD1B1DA749F602E /* Sources */,
+				05DF307D8A4B85D2DF45580F /* Tests */,
+				C82319245D1D15702D967B45 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		156DB097C213219ECD4EB8B3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B1A2C89B189A11093D09C36E /* Assets.xcassets */,
+				85C336CA1E4697D1A12D1D77 /* SonyWiFiImport.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		24CF360FCADFEE53787F69F7 /* SonyWiFiImportTests */ = {
+			isa = PBXGroup;
+			children = (
+				69C5426BFD7C96FD22F61E28 /* ProtocolTests.swift */,
+			);
+			path = SonyWiFiImportTests;
+			sourceTree = "<group>";
+		};
+		2F2DF741603E1AF7A2EB63F6 /* PTPIP */ = {
+			isa = PBXGroup;
+			children = (
+				ED1C5BD89EB616B01795D363 /* ByteCoding.swift */,
+				FA92F9C979BEF7F02F428DAB /* PTPDeviceInfo.swift */,
+				23F4E17DC1A48833A7223859 /* PTPIPPackets.swift */,
+				238B9D49DBA3DF75786074EA /* PTPIPSocket.swift */,
+				7498F34A384570FAB50886F0 /* PTPObjectInfo.swift */,
+				76A3FD8E9B95190927A5A032 /* PTPSession.swift */,
+			);
+			path = PTPIP;
+			sourceTree = "<group>";
+		};
+		3BAF8AFB1C9D7A8E7732B9BB /* Discovery */ = {
+			isa = PBXGroup;
+			children = (
+				560CC80B202610B529FE5687 /* SSDPMessage.swift */,
+				DFFA2A2286175AC0083EEB30 /* SSDPMonitor.swift */,
+			);
+			path = Discovery;
+			sourceTree = "<group>";
+		};
+		444A75DD4D0005FE35B2E6A5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7612935CCCE9EACD5FE846FA /* AppLog.swift */,
+				6DCA9A1F7CAF940CE5E69F49 /* AppModel.swift */,
+				8A0478D1568D626AFBB8514D /* Preferences.swift */,
+				08A726572D89F607A8283142 /* SonyWiFiImportApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		500A7EAE4B481598B9B3C96D /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				75D6C8C187BB66461E1F7E17 /* ActivityLogView.swift */,
+				8B9978C8F4688A230D1245E5 /* MainView.swift */,
+				552098BE270C78BA7C3039CA /* MenuBarMenu.swift */,
+				53FC27C1567A61A331EDFAEF /* PairingSheet.swift */,
+				7DE996A69CE2E9F11CBCD69A /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		845EEB4986F5EA2E572DDA96 /* Pairing */ = {
+			isa = PBXGroup;
+			children = (
+				A932F67F524539FD00F9D95F /* SonyWiFiImport-Bridging-Header.h */,
+				D4B776B51DD6BAE2F1813609 /* SWIUSBPairing.h */,
+				8AA80FAF55C1756490581AAE /* SWIUSBPairing.m */,
+			);
+			path = Pairing;
+			sourceTree = "<group>";
+		};
+		974C066A3BD1B1DA749F602E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				444A75DD4D0005FE35B2E6A5 /* App */,
+				3BAF8AFB1C9D7A8E7732B9BB /* Discovery */,
+				FC7A1988CE1E5FBF99E48DB9 /* Import */,
+				845EEB4986F5EA2E572DDA96 /* Pairing */,
+				2F2DF741603E1AF7A2EB63F6 /* PTPIP */,
+				500A7EAE4B481598B9B3C96D /* UI */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C82319245D1D15702D967B45 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA251C5D73886084C3BE4A14 /* SonyWiFiImport.app */,
+				57345420082A7C146FE03513 /* SonyWiFiImportTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC7A1988CE1E5FBF99E48DB9 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				D62E938331D010DF571BA81B /* ImportEngine.swift */,
+				6E5B99EB11F7F68DB79D89F0 /* ImportLedger.swift */,
+				0F6FE9C8892895533E17DBF4 /* ImportPlan.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		868FE6BF4B850B702E1F4768 /* SonyWiFiImportTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8AAD08423A976E5355778FB8 /* Build configuration list for PBXNativeTarget "SonyWiFiImportTests" */;
+			buildPhases = (
+				B6A52C57A5790B3385C0A831 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SonyWiFiImportTests;
+			packageProductDependencies = (
+			);
+			productName = SonyWiFiImportTests;
+			productReference = 57345420082A7C146FE03513 /* SonyWiFiImportTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D9A45558B0A03D208F2910D6 /* SonyWiFiImport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A6880C72C4AC4678ECF4014 /* Build configuration list for PBXNativeTarget "SonyWiFiImport" */;
+			buildPhases = (
+				82EB89FEF2C316927BCEB937 /* Sources */,
+				FC5A06AFA9AEDC7C6DA6FCAA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SonyWiFiImport;
+			packageProductDependencies = (
+			);
+			productName = SonyWiFiImport;
+			productReference = FA251C5D73886084C3BE4A14 /* SonyWiFiImport.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		825B7E169796B5E3C236C42D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					868FE6BF4B850B702E1F4768 = {
+						DevelopmentTeam = PAJ4L89MD3;
+						ProvisioningStyle = Automatic;
+					};
+					D9A45558B0A03D208F2910D6 = {
+						DevelopmentTeam = PAJ4L89MD3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9B1043CE3834F0F7ABCF48EC /* Build configuration list for PBXProject "SonyWiFiImport" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0F1EC31CEB492D587FF28000;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C82319245D1D15702D967B45 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D9A45558B0A03D208F2910D6 /* SonyWiFiImport */,
+				868FE6BF4B850B702E1F4768 /* SonyWiFiImportTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC5A06AFA9AEDC7C6DA6FCAA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E4DA04450FD934221AF1A2B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		82EB89FEF2C316927BCEB937 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BC08F59971172CC34405018 /* ActivityLogView.swift in Sources */,
+				0FD09256A8581327E74C3D9F /* AppLog.swift in Sources */,
+				5E877591B46BF2103F47CF04 /* AppModel.swift in Sources */,
+				D886353AFFE5E68466D3E1DA /* ByteCoding.swift in Sources */,
+				46CCF7ED453453E2CA40B486 /* ImportEngine.swift in Sources */,
+				C8DD06C59E4EEF2C37B3672B /* ImportLedger.swift in Sources */,
+				F1107684BA46861DC0FF5DC9 /* ImportPlan.swift in Sources */,
+				7AF310D7AB2ADC374704B4FB /* MainView.swift in Sources */,
+				2DC5C2B79B3EA4ED323E0314 /* MenuBarMenu.swift in Sources */,
+				24B92C394E9F11FA25B70828 /* PTPDeviceInfo.swift in Sources */,
+				8AF1EEC2C64350ED2F5032E2 /* PTPIPPackets.swift in Sources */,
+				74608DB4E3CB09BD0490C937 /* PTPIPSocket.swift in Sources */,
+				B5DDE410BDDC8DB08A47A328 /* PTPObjectInfo.swift in Sources */,
+				466E3F0280EDCF938ECAF6D9 /* PTPSession.swift in Sources */,
+				B96F81E4644ABAF54320B642 /* PairingSheet.swift in Sources */,
+				B2F6BF80C0F1DCF83D15E438 /* Preferences.swift in Sources */,
+				2CA56064745369F3522A1A9E /* SSDPMessage.swift in Sources */,
+				98B406BE0A4CFDAC526342BB /* SSDPMonitor.swift in Sources */,
+				DFB2774491557B58F8C5CABB /* SWIUSBPairing.m in Sources */,
+				574E7F20B7FB3C5D71C2B73D /* SettingsView.swift in Sources */,
+				50063F9341F284F145ACE7FF /* SonyWiFiImportApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6A52C57A5790B3385C0A831 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AFC12ECFC958D9B1744911E /* ByteCoding.swift in Sources */,
+				DB37075BE019EBBD7F224F8A /* ImportPlan.swift in Sources */,
+				DC6678B15E29D4FC119FF541 /* PTPDeviceInfo.swift in Sources */,
+				33E970D41CF1A7A961128B07 /* PTPIPPackets.swift in Sources */,
+				3D68B368B41CFE2F38974CA5 /* PTPObjectInfo.swift in Sources */,
+				58DA85AF3F84766B59FD68B4 /* ProtocolTests.swift in Sources */,
+				1EEB363AE0AFB0EC589DDC62 /* SSDPMessage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		155AF692D958FFEDE793956D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manueldeprada.SonyWiFiImportTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		20E11E7D2A163C2BE46B53B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = PAJ4L89MD3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		497FFFEBA6BAFFA9025F3582 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manueldeprada.SonyWiFiImportTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		78693B460DFEC38505C68B6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = PAJ4L89MD3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E94E4072A80F3C343C962AE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/SonyWiFiImport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sony Wi-Fi Import";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License. Not affiliated with Sony.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Sony Wi-Fi Import listens for your camera's Send to Computer announcement on the local network and downloads the photos it offers.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOUSBHost,
+					"-framework",
+					IOKit,
+					"-framework",
+					AccessoryAccess,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manueldeprada.SonyWiFiImport;
+				PRODUCT_NAME = "Sony Wi-Fi Import";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Pairing/SonyWiFiImport-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		EA9B06EBF7E5A3B48A1FFED0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/SonyWiFiImport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sony Wi-Fi Import";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License. Not affiliated with Sony.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Sony Wi-Fi Import listens for your camera's Send to Computer announcement on the local network and downloads the photos it offers.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOUSBHost,
+					"-framework",
+					IOKit,
+					"-framework",
+					AccessoryAccess,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manueldeprada.SonyWiFiImport;
+				PRODUCT_NAME = "Sony Wi-Fi Import";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Pairing/SonyWiFiImport-Bridging-Header.h";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A6880C72C4AC4678ECF4014 /* Build configuration list for PBXNativeTarget "SonyWiFiImport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E94E4072A80F3C343C962AE6 /* Debug */,
+				EA9B06EBF7E5A3B48A1FFED0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8AAD08423A976E5355778FB8 /* Build configuration list for PBXNativeTarget "SonyWiFiImportTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				155AF692D958FFEDE793956D /* Debug */,
+				497FFFEBA6BAFFA9025F3582 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9B1043CE3834F0F7ABCF48EC /* Build configuration list for PBXProject "SonyWiFiImport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78693B460DFEC38505C68B6B /* Debug */,
+				20E11E7D2A163C2BE46B53B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 825B7E169796B5E3C236C42D /* Project object */;
+}
